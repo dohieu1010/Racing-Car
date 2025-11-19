@@ -84,8 +84,7 @@ Chỉnh sửa `config.json` để thay đổi:
 ## Yêu cầu hệ thống:
 - Visual Studio 2022
 
-## Link video demo Youtube:
-- https://youtu.be/fzqxzpwJYCY
+## Yêu cầu hệ thống:
 - SFML 2.6
 - C++17 standard
 - Windows 10/11
@@ -93,3 +92,6 @@ Chỉnh sửa `config.json` để thay đổi:
 ## Build Configuration:
 - Debug: Sử dụng SFML debug libraries (*-d.lib)
 - Release: Sử dụng SFML release libraries (*.lib)
+
+## Link demo game Youtube:
+- https://youtu.be/fzqxzpwJYCY
