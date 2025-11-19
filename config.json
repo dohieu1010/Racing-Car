@@ -1,0 +1,109 @@
+{
+    "trackSettings": {
+        "leftBorder": 140,
+        "rightBorder": 660,
+        "topBorder": 0,
+        "bottomBorder": 600,
+        "backgroundSpeed": 0.1
+    },
+    "gameSettings": {
+        "screenWidth": 800,
+        "screenHeight": 600,
+        "initialGameSpeed": 1.5,
+        "levelsystem": {
+            "totalLevels": 5,
+            "pointsPerLevel": 10,
+            "levels": {
+                "1": {
+                    "scoreThreshold": 10,
+                    "speedMultiplier": 1,
+                    "playerTexture": "cars/racer1.png"
+                },
+                "2": {
+                    "scoreThreshold": 20,
+                    "speedMultiplier": 2,
+                    "playerTexture": "cars/racer2.png"
+                },
+                "3": {
+                    "scoreThreshold": 30,
+                    "speedMultiplier": 3,
+                    "playerTexture": "cars/racer3.png"
+                },
+                "4": {
+                    "scoreThreshold": 40,
+                    "speedMultiplier": 4,
+                    "playerTexture": "cars/racer4.png"
+                },
+                "5": {
+                    "scoreThreshold": 50,
+                    "speedMultiplier": 5,
+                    "playerTexture": "cars/racer5.png"
+                }
+            }
+        },
+        "speedIncreaseThresholds": [
+            {
+                "score": 10,
+                "speed": 2
+            },
+            {
+                "score": 20,
+                "speed": 3
+            },
+            {
+                "score": 30,
+                "speed": 4
+            },
+            {
+                "score": 40,
+                "speed": 5
+            },
+            {
+                "score": 50,
+                "speed": 6
+            }
+        ]
+    },
+    "carSettings": {
+        "playerSpeed": 10,
+        "carWidth": 40,
+        "carHeight": 70,
+        "collisionTolerance": 30
+    },
+    "opponentCars": [
+        {
+            "textureFile": "cars/obs1.png",
+            "initialY": 0
+        },
+        {
+            "textureFile": "cars/obs2.png",
+            "initialY": -100
+        },
+        {
+            "textureFile": "cars/obs3.png",
+            "initialY": -200
+        },
+        {
+            "textureFile": "cars/obs4.png",
+            "initialY": -300
+        }
+    ],
+    "resources": {
+        "backgroundTexture": "cars/background.png",
+        "playerTexture": "cars/racer.png",
+        "gameOverTexture": "cars/over.png",
+        "font": "font/xirod.ttf",
+        "levelTextures": {
+            "level1": "cars/racer1.png",
+            "level2": "cars/racer2.png",
+            "level3": "cars/racer3.png",
+            "level4": "cars/racer4.png",
+            "level5": "cars/racer5.png"
+        },
+        "sounds": {
+            "gameMusic": "sound/game.wav",
+            "crashSound": "sound/crash.wav",
+            "levelUp": "sound/start.wav"
+        }
+    }
+}

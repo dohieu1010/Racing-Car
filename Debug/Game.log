@@ -1,0 +1,19 @@
+﻿  GameManager.cpp
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(34,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(49,59): warning C4244: 'argument': conversion from 'const double' to 'unsigned int', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(49,45): warning C4244: 'argument': conversion from 'const double' to 'unsigned int', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(54,63): warning C4244: 'argument': conversion from 'const double' to 'int', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(308,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(543,17): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(575,21): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,62): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,62): warning C4244:         with
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,62): warning C4244:         [
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,62): warning C4244:             T=float
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,62): warning C4244:         ]
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,43): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,43): warning C4244:         with
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,43): warning C4244:         [
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,43): warning C4244:             T=float
+C:\Users\HIEU PC\Downloads\Game_version_new\Game\Game\GameManager.cpp(608,43): warning C4244:         ]
+  Game.vcxproj -> C:\Users\HIEU PC\Downloads\Game_version_new\Game\Debug\Game.exe

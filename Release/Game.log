@@ -1,0 +1,10 @@
+﻿  main.cpp
+D:\Code\Codedao\Car_Racing\Game\Game\main.cpp(35,50): warning C4244: 'argument': conversion from 'const double' to 'unsigned int', possible loss of data
+D:\Code\Codedao\Car_Racing\Game\Game\main.cpp(35,36): warning C4244: 'argument': conversion from 'const double' to 'unsigned int', possible loss of data
+D:\Code\Codedao\Car_Racing\Game\Game\main.cpp(40,62): warning C4244: 'argument': conversion from 'const double' to 'int', possible loss of data
+  Generating code
+  0 of 320 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  Game.vcxproj -> D:\Code\Codedao\Car_Racing\Game\Release\Game.exe
